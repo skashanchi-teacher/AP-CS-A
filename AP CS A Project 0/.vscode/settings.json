@@ -1,6 +1,9 @@
 {
     "java.project.sourcePaths": ["src"],
     "java.project.outputPath": "bin",
+    "editor.inlayHints.enabled": "off",
+    "editor.hover.enabled": "off",
+    "editor.parameterHints.enabled": false,
     "java.project.referencedLibraries": [
         "lib/**/*.jar"
     ]
