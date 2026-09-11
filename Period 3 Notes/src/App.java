@@ -2,9 +2,9 @@ import java.util.Scanner;
 //don't have to import anything that's in the same folder as the main method
 public class App {
 
-    public static int sum(int x, int y){
-        //System.out.println(x+y);
-        
+    public static void sum(int x, int y){
+        System.out.println(x+y);
+        //return x+y;
         //System.out.println(x);
     }
     public static void main(String[] args) {
@@ -14,6 +14,7 @@ public class App {
 
         //Method type 2
         System.out.println(sum(1,2)); //static in this current file
+        int x = sum(1,2);
         sum(2,3); //static 
         int x = 44;
         int z = 6;
@@ -31,6 +32,37 @@ public class App {
         Rectangle r = new Rectangle();
         Rectangle r1 = new Rectangle(1,2);
         double w = r1.calcArea();
+
+        //r1 = Rectangle() **REMEMBER**
+        System.out.println(r1.getLength());
+        r1.setLength(17);
+        w = r1.calcArea();
+        System.out.println(w);
+        //why is length private?
+        //how can i make a work around?
+
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+        //System.out.println(r1.length);
+        //System.out.println(r1.getLength());
+        //r1.setLength(-20);
+        //r1.length = -20;
+
+
+        double w = r1.calcArea();
         System.out.println(w);
 
         System.out.println(r1.calcPerimeter());
@@ -43,6 +75,8 @@ public class App {
         Circle c1 = new Circle();
         Circle c2 = new Circle(10);
         System.out.println(c1.calcArea());
+
+
 
 
 
